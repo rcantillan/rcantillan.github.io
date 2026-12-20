@@ -17,6 +17,7 @@ format:
 ```{=html}
 <div class="home-shell">
 <section class="hero" aria-labelledby="name">
+      <figure><img src="../img/originaltheoryor00wrig_0137.jpg" alt="Ilustración histórica de estructuras celestes"><figcaption><em>An Original Theory of the Universe</em><br>Thomas Wright, 1750</figcaption></figure>
       <div>
         <p class="eyebrow">Sociología · Estratificación · Ciencia de redes</p>
         <h1 id="name">Roberto Cantillan</h1>
@@ -24,13 +25,16 @@ format:
         <p class="affiliation">Candidato a Doctor en Sociología<br>Pontificia Universidad Católica de Chile</p>
         <div class="actions"><a class="primary" href="../about/index.html">Explorar mi investigación <span aria-hidden="true">→</span></a><a href="../pdf/CV_Roberto_Cantillan.pdf">Ver CV ↗</a></div>
       </div>
-      <figure><img src="../img/originaltheoryor00wrig_0137.jpg" alt="Ilustración histórica de estructuras celestes"></figure>
+    </section>
+    <section class="work research" aria-labelledby="research">
+      <div class="section-heading"><h2 id="research">Investigación</h2></div>
+      <div class="topics"><div><h3>Desigualdad en el trabajo y la educación</h3><p>Las ocupaciones y las escuelas cambian constantemente, pero sus jerarquías persisten. Estudio por qué: los nuevos requerimientos de habilidades viajan por trayectorias laborales ordenadas por estatus, de modo que las habilidades cognitivas se concentran arriba y las físicas se hunden abajo. En educación, analizo cómo los currículos y los pares del barrio orientan a los estudiantes hacia destinos desiguales.</p></div><div><h3>Redes, difusión y estatus</h3><p>No todos los vínculos cumplen la misma función. Los que difunden información no suelen ser los que impulsan la adopción, y quienes se ubican entre grupos rara vez los conectan. También estudio el estatus como un proceso relacional: cómo se gana, se pierde y se imita, desde la reputación en línea hasta un siglo de modas en los nombres.</p></div></div>
     </section>
     <section class="work" aria-labelledby="updates">
       <div class="section-heading"><h2 id="updates">Novedades</h2></div>
-      <article><time datetime="2026-10">Oct 2026</time><div><h3>The Ties That Open a Community Are Not the Ties That Move It</h3><p>Social Networks Group · UC — Próxima presentación</p></div><a href="https://rcantillan.github.io/slides/relational_portability/slides.html#/title-slide" aria-label="Diapositivas: The Ties That Open a Community Are Not the Ties That Move It">Diapositivas ↗</a></article>
-      <article><time datetime="2026-10">Oct 2026</time><div><h3>When Do Alternatives Threaten a Tie?</h3><p>Social Networks Group · UC — Próxima presentación</p></div><a href="https://rcantillan.github.io/slides/relational_persistence/slides.html#/title-slide" aria-label="Diapositivas: When Do Alternatives Threaten a Tie?">Diapositivas ↗</a></article>
-      <article><time datetime="2026-08">Aug 2026</time><div><h3>A Matthew Effect in Occupational Skill Content</h3><p>RC28 Summer Meeting · New York University</p></div><a href="https://rcantillan.github.io/slides/rc28_nyu/slides_revised.html" aria-label="Diapositivas: A Matthew Effect in Occupational Skill Content">Diapositivas ↗</a></article>
+      <article><time datetime="2026-08">Ago 2026</time><div><h3>A Matthew Effect in Occupational Skill Content</h3><p>RC28 Summer Meeting · New York University — Premio</p></div><a href="https://rcantillan.github.io/slides/rc28_nyu/slides_revised.html" aria-label="Diapositivas: A Matthew Effect in Occupational Skill Content">Diapositivas ↗</a></article>
+      <article><time datetime="2026-01">Ene 2026</time><div><h3>Structurally Conditioned Diffusion Reproduces Skills-Based Stratification</h3><p>RC28 International Conference · Sciences Po (online)</p></div><a href="https://rcantillan.github.io/slides/coes_mobility/slides.html" aria-label="Diapositivas: Structurally Conditioned Diffusion Reproduces Skills-Based Stratification">Diapositivas ↗</a></article>
+      <article><time datetime="2025">2025</time><div><h3>Asymmetric Trajectory Channeling in Labor Markets</h3><p>IC2S2, Norrköping · INAS, Columbia University</p></div><a href="../talk/posts/IC2S2/index.html">Detalles →</a></article>
     </section>
 </div>
 ```
