@@ -18,23 +18,34 @@ On this page, you will find the results of projects I was involved in and submit
 
 ---
 
-### Working Papers & Preprints
+### Preprints
 
-Cantillan, R., & Bucca, M. (2026). Structurally conditioned diffusion: How asymmetric trajectory channeling reproduces skills-based stratification. arXiv preprint. [https://doi.org/10.48550/arXiv.2602.21369](https://doi.org/10.48550/arXiv.2602.21369) [<i class="fas fa-file-pdf"></i>](https://doi.org/10.48550/arXiv.2602.21369)
+Cantillan, R., & Bucca, M. (2026). Structurally conditioned diffusion reproduces skills-based stratification. _arXiv:2602.21369_. [https://doi.org/10.48550/arXiv.2602.21369](https://doi.org/10.48550/arXiv.2602.21369) [<i class="fas fa-file-pdf"></i>](https://doi.org/10.48550/arXiv.2602.21369)
 
 Cantillan, R., Ahumada, G., & Espinoza, V. (2026). Multiple membership configurations and trust formation: Structural precarity in highly unequal societies. SocArXiv. [https://doi.org/10.31235/osf.io/6v9mt_v1](https://doi.org/10.31235/osf.io/6v9mt_v1) [<i class="fas fa-file-pdf"></i>](https://doi.org/10.31235/osf.io/6v9mt_v1)
 
 
-### Forthcoming
+### Manuscripts under review
 
-Bucca, M., Cantillan, R., Molina, M., Pesando, L. (manuscript in preparation) Trickle-Down Names: How Social Class Shapes Naming Patterns
+Cantillan, R., & Bucca, M. _Status-sorted diffusion widens skill divides: As occupations change, socio-cognitive skills move up, sensory-physical ones move down._
 
-Ramond, Q. & Cantillan, R (manuscript in preparation) Neighborhood peer effects in school choice. 
-
-Cantillan, R. & Bucca, M. (Manuscript in preparation) When Exposure Is Not Enough: large Functional Bandwidth and the Bottleneck Logic of Risk-Bearing Adoption
+Samaniego, H., Menezes, R., Cantillán, R., Otero, G., Bucca, M., & Evsukoff, A. _Brokerage without bridging: Middle-income residents do not connect rich and poor in Brazilian cities._
 
 
-### Papers
+### Papers and manuscripts in preparation
+
+Cantillan, R. _The ties that open a community are not the ties that move it: Task-specific relational advantage in diffusion._ Shows that advice networks extend the reach of microfinance information, while everyday visiting ties better predict adoption in rural India.
+
+Cantillan, R., Bucca, M., & Torres Rosales, G. _Curricular renewal and the relational structure of educational stratification._ Distinguishes what U.S. programs teach from how they combine content to assess whether curricular renewal narrows gaps by admissions selectivity.
+
+Ramond, Q., & Cantillan, R. _Neighborhood peer influence in secondary school choice._ Links Chilean admissions cohorts to test whether school-choice overlap among neighbors varies with their relative socioeconomic status.
+
+_Status loss and continued participation_ (working title). With Mario D. Molina and Inna Smirnova. Examines whether users contribute less after losing reputation in Stack Overflow's 2010 reform.
+
+Bucca, M., Cantillan, R., Molina, M. D., & Pesando, L. M. _Posh flight: Emulation from below and elite innovation in a century of naming._ Tests whether elites shift to new names as their earlier choices spread across class lines.
+
+
+### Peer-reviewed papers
 
 Ahumada, G., Cantillan, R., & Jara, B. (2024). Social capital and individual well-being in the post-disaster period: The case of Hurricane Maria in Puerto Rico. _International Journal of Disaster Risk Reduction_, 103, 104308. [https://doi.org/10.1016/j.ijdrr.2024.104308](https://doi.org/10.1016/j.ijdrr.2024.104308) [<i class="fas fa-file-pdf"></i>](pdf/1-s2.0-S2212420924000700-main.pdf)
 
